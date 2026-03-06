@@ -1,0 +1,9 @@
+{
+  "Okay": "4.5.2",
+  "version": "1.0.0",
+  "moduleName": "Unofficial REST API for OkayCMS",
+  "vendor": {
+    "email": "me@roka.mk",
+    "site": "https://roka.mk"
+  }
+}
