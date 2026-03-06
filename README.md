@@ -20,6 +20,9 @@ Vendor: [roka.mk](https://roka.mk) · me@roka.mk
 
 ---
 
+![Screenshot](ss1.jpg)
+![Screenshot](ss2.jpg)
+
 ## Installation
 
 1. Copy the `RokaStudio/RestApi` folder into `Okay/Modules/RokaStudio/`.
