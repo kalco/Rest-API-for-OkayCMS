@@ -1,4 +1,4 @@
-# RokaStudio — REST API for OkayCMS
+# REST API for OkayCMS
 
 An unofficial REST API module for OkayCMS 4.5.x.
 Vendor: [roka.mk](https://roka.mk) · me@roka.mk
@@ -441,11 +441,11 @@ Query parameters also accepted:
 
 | Code | Meaning                                     |
 |------|---------------------------------------------|
-| 400  | Bad request — missing or invalid field      |
-| 401  | Unauthorized — invalid/missing API key      |
-| 403  | Forbidden — manager auth required or insufficient permissions |
+| 400  | Bad request - missing or invalid field      |
+| 401  | Unauthorized - invalid/missing API key      |
+| 403  | Forbidden - manager auth required or insufficient permissions |
 | 404  | Not found                                   |
-| 409  | Conflict — duplicate (email, login, etc.)   |
+| 409  | Conflict - duplicate (email, login, etc.)   |
 | 429  | Rate limit exceeded (100 req/min per key)   |
 | 500  | Internal server error                       |
 
