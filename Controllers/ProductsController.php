@@ -413,6 +413,7 @@ class ProductsController
             'categories' => array_map(fn($c) => ['id' => (int)$c->id, 'name' => $c->name, 'url' => $c->url], $cats),
             'main_image' => !empty($gallery) ? $gallery[0]['original'] : null,
             'gallery'    => $gallery,
+            'features'   => $apiHelper->buildProductFeatures($product->id),
             'variants'   => array_map(function ($v) use ($money) {
                 return [
                     'id'            => (int)$v->id,
@@ -436,7 +437,6 @@ class ProductsController
             $data['meta_description'] = $product->meta_description ?? '';
             $data['rating']           = (float)($product->rating ?? 0);
             $data['votes']            = (int)($product->votes ?? 0);
-            $data['features']         = $apiHelper->buildProductFeatures($product->id);
             $data['reviews']          = array_map(fn($r) => [
                 'id'      => (int)$r->id,
                 'name'    => $r->name,
